@@ -12,6 +12,20 @@
 
 `SELECT @@MAX_CONNECTIONS;`
 
+####避免表扫描
+1. 利用query_cache,调整sql语句写法
+2. Force index(createtime),告知mysql优化器，避免表扫描`SELECT missionid,nodeid FROM task_history FORCE INDEX(missionid) WHERE missionid IN ( %s ) AND nodetype= 2  AND type=4`
+3. 建立联合索引createtime_nodetype_type,并且强制走索引
+
+>实际测试结果表明并不是每次都优于单独索引，和数据规模有比较大的关系
+
+####查询数据库大小
+1. use information_schema
+2. select * from information_schema.TABLES where information_schema.TABLES.TABLE_SCHEMA='encodeonline'  and       information_schema.TABLES.TABLE_NAME='encode_task_history'\G
+3. select concat(round(sum(data_LENGTH)/(1024*1024),2),'MB') as 'Data Size' from tables where table_schema='encodeonline' 数据库表大小
+4. select concat(round(sum(index_LENGTH)/(1024*1024),2),'MB') as 'Data Size' from tables where table_schema=''encodeonline'' 数据库索引大小
+
+
 ###常用命令
 
 
