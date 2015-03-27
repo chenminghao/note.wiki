@@ -1,1 +1,3 @@
-java info
+*hadoop
+*hdfs
+*mapreauce
