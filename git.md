@@ -24,3 +24,11 @@
 >clone
  
 `git clone ssh://xxx@xxx.xxx.xxx.xxx:22/home/cmh/source/marsfuturers/.git/`
+
+>连接
+
+`ssh://xxx@xxx.xxx.xxx.xxx:22/home/cmh/git/robot.git`
+
+>push
+
+`git push ssh://xxx@xxx.xxx.xxx.xxx:22/home/cmh/source/oop/.git/  master //`
