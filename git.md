@@ -1,6 +1,4 @@
-####git
-
->安装
+####安装
 
 `apt-get install git-core`
 
