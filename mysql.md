@@ -14,7 +14,7 @@
 
 ####避免表扫描
 1. 利用query_cache,调整sql语句写法
-2. Force index(createtime),告知mysql优化器，避免表扫描`SELECT missionid,nodeid FROM task_history FORCE INDEX(missionid) WHERE missionid IN ( %s ) AND nodetype= 2  AND type=4`
+2. Force index(createtime),告知mysql优化器，避免表扫描`SELECT missionid,nodeid FROM task_history FORCE INDEX(createtime) WHERE createtime>='' and createtime<='' `
 3. 建立联合索引createtime_nodetype_type,并且强制走索引
 
 >实际测试结果表明并不是每次都优于单独索引，和数据规模有比较大的关系
