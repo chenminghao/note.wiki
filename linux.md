@@ -9,4 +9,4 @@
 
 >远程主机copy到当前系统
 
-`scp -P 12 phenix@XXX.XXX.XXX.XXX:/home/phenix/tmp/mysql-bin.001280 mysql-bin.001280`
+`scp -P 22 xxx@XXX.XXX.XXX.XXX:/home/xxx/tmp/mysql-bin.001280 mysql-bin.001280`
