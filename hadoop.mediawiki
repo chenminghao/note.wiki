@@ -36,7 +36,7 @@ Unable to load native-hadoop library for your platform... using builtin-java cla
 
 #####集群部署
 
->1(NameNode)|2(DataNode)|3(DataNode)
+> 1(NameNode)|2(DataNode)|3(DataNode)
 
 * ssh无密码登录
 
@@ -87,24 +87,3 @@ Unable to load native-hadoop library for your platform... using builtin-java cla
 * http://2:50070/
 
 * http://3:8088/
-
-#####HDFS
-
-***
-
-#####MapReduce
-
-***
-
-#####YARN
-
-***
-
-#####Hbase
-
-***
-
-
-#####ZooKeeper
-
-***
