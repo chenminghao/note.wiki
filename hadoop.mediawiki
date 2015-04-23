@@ -34,7 +34,6 @@
 * hadoop-2.5.2/lib/native/libhadoop.so.1.0.0 该文件在64位上编译，如果在32位机器上运行会有以下warn
 Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
 
-
 #####集群部署
 
 >1(NameNode)|2(DataNode)|3(DataNode)
