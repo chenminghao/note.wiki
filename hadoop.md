@@ -38,7 +38,7 @@ Unable to load native-hadoop library for your platform... using builtin-java cla
 
 > 1(NameNode)|2(DataNode)|3(DataNode)
 
-* ssh无密码登录
+> ssh无密码登录
 
 * mkdir .ssh/
 
@@ -56,15 +56,15 @@ Unable to load native-hadoop library for your platform... using builtin-java cla
 
 * 校验  ssh phenix@2 -p12
 
-* core-site.xml配置文件
+> core-site.xml配置文件
 
-* hdfs-site.xml
+> hdfs-site.xml
 
-* mapred-site.xml
+> mapred-site.xml
 
-* yarn-site.xml
+> yarn-site.xml
 
-* 异常以及解决方法
+> 异常以及解决方法
 
 * Datanode denied communication with namenode because hostname cannot be resolved
 
@@ -79,6 +79,8 @@ Unable to load native-hadoop library for your platform... using builtin-java cla
 * sbin/stop-dfs.sh  
 
 * sbin/stop-yarn.sh
+
+> 测试
 
 * bin/hadoop fs -mkdir -p input
 
