@@ -1,6 +1,5 @@
 ####hadoop2.X
 
-***
 >包含项目
 
 * Hadoop Common
