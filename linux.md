@@ -10,3 +10,11 @@
 >远程主机copy到当前系统
 
 `scp -P 22 xxx@XXX.XXX.XXX.XXX:/home/xxx/tmp/mysql-bin.001280 mysql-bin.001280`
+
+###too many open files
+
+> ulimit -a
+
+* 不同帐号之间时无法共享设置的
+
+>
