@@ -16,6 +16,7 @@
 > ulimit -a
 
 * 不同帐号之间时无法共享设置的
+`su - userabc`
 
 `lsof -n|awk '{print $2}'|sort|uniq -c|sort -nr|more`
 
