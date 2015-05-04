@@ -17,4 +17,8 @@
 
 * 不同帐号之间时无法共享设置的
 
->
+`lsof -n|awk '{print $2}'|sort|uniq -c|sort -nr|more`
+
+`cd /proc/进程id/fd `
+
+`ls |wc -l`
