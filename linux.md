@@ -22,3 +22,5 @@
 `cd /proc/进程id/fd `
 
 `ls |wc -l`
+
+`lsof -p 22421|wc -l `
