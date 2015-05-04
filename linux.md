@@ -24,3 +24,5 @@
 `ls |wc -l`
 
 `lsof -p 22421|wc -l `
+
+`cat /proc/进程id/limits`
