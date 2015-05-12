@@ -67,25 +67,20 @@ Unable to load native-hadoop library for your platform... using builtin-java cla
 > 异常以及解决方法
 
 * Datanode denied communication with namenode because hostname cannot be resolved
-
 * /etc/hosts 中添加hostname
 
 > 启动
 
 * sbin/start-dfs.sh 
-
 * sbin/start-yarn.sh  
-
 * sbin/stop-dfs.sh  
-
 * sbin/stop-yarn.sh
+* sbin/mr-jobhistory-daemon.sh start historyserver
+* sbin/mr-jobhistory-daemon.sh stop historyserver
 
 > 测试
 
 * bin/hadoop fs -mkdir -p input
-
 * bin/hadoop fs -copyFromLocal README.txt input
-
 * http://2:50070/
-
 * http://3:8088/
