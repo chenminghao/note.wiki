@@ -1,12 +1,13 @@
-###软链接
-`ln -s /var/www/cmh/jdk1.6.0_29 /var/www/cmh/jdk`
-
 ###保持ssh连接不断
 `vim /etc/ssh/ssh_config`
 
 >单位为秒
 
 `ServerAliveInterval 30`
+
+###软链接
+>就是一个快捷方式
+`ln -s /var/www/cmh/jdk1.6.0_29 /var/www/cmh/jdk`
 
 ###scp
 
