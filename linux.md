@@ -7,6 +7,7 @@
 
 ###软链接
 >就是一个快捷方式
+
 `ln -s /var/www/cmh/jdk1.6.0_29 /var/www/cmh/jdk`
 
 ###scp
