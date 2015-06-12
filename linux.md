@@ -1,3 +1,6 @@
+###软链接
+`ln -s /var/www/cmh/jdk1.6.0_29 /var/www/cmh/jdk`
+
 ###保持ssh连接不断
 `vim /etc/ssh/ssh_config`
 
