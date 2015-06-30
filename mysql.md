@@ -25,8 +25,11 @@
 3. select concat(round(sum(data_LENGTH)/(1024*1024),2),'MB') as 'Data Size' from tables where table_schema='encodeonline' 数据库表大小
 4. select concat(round(sum(index_LENGTH)/(1024*1024),2),'MB') as 'Data Size' from tables where table_schema=''encodeonline'' 数据库索引大小
 
+####二进制日志查看
+1. scp -P 22 xx.log phenix@xx.xx.xx.xx:/home/phenix/tmp/
+2. mysql/bin/mysqlbinlog --start-datetime='2014-04-20 13:09:50' --stop-datetime='2014-04-20 13:15:00'  /home/phenix/tmp/mysql-bin.000508 >/home/phenix/chenminghao/17533/data/mysql1.txt
+3.  cat mysql1.txt| grep -v storagenodeid| grep storagenode> locatotal.txt
 
 ###常用命令
-
 
 
