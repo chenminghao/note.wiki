@@ -9,6 +9,7 @@
 `sudo apt-get install sysstat`
 
 1. iostat -x 3 5 每隔3秒 输出一次全统计信息，一共5次
+2.%util:          一秒中有百分之多少的时间用于 I/O 操作
 
 ###软链接
 >就是一个快捷方式
