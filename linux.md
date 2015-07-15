@@ -5,6 +5,9 @@
 
 `ServerAliveInterval 30`
 
+###io性能查看
+`sudo apt-get install sysstat`
+1. iostat -x 3 5 每隔3秒 输出一次全统计信息，一共5次
 ###软链接
 >就是一个快捷方式
 
