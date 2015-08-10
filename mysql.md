@@ -31,5 +31,8 @@
 3.  cat mysql1.txt| grep -v storagenodeid| grep storagenode> locatotal.txt
 
 ###常用命令
+####修改权限
+`grant all privileges on *.* to 'root'@'xx.xx.xx.xx' identified by '88888';` 
+`内网地址可以 xx.xx.xx.%`
 
 
