@@ -37,4 +37,7 @@
 `内网地址可以 xx.xx.xx.%`
 
 ` flush privileges;`
+####查看所有的用户和权限
+`select * from mysql.user`
 
+`  grant select on forex.* to 88@'xx.xx.xx.xx' identified by 'xxx' ;`
